@@ -1,0 +1,37 @@
+[Wed Dec 11 14:09:19.355500 2024] [core:warn] [pid 19160:tid 484] AH00098: pid file D:/phpstudy_pro/Extensions/Apache2.4.39/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 11 14:09:19.358500 2024] [mpm_winnt:notice] [pid 19160:tid 484] AH00455: Apache/2.4.39 (Win64) OpenSSL/1.1.1b mod_fcgid/2.3.9a mod_log_rotate/1.02 configured -- resuming normal operations
+[Wed Dec 11 14:09:19.359500 2024] [mpm_winnt:notice] [pid 19160:tid 484] AH00456: Server built: Mar 27 2019 11:06:20
+[Wed Dec 11 14:09:19.359500 2024] [core:notice] [pid 19160:tid 484] AH00094: Command line: 'D:\\phpstudy_pro\\COM\\..\\Extensions\\Apache2.4.39\\\\bin\\httpd.exe -d D:/phpstudy_pro/Extensions/Apache2.4.39'
+[Wed Dec 11 14:09:19.366126 2024] [mpm_winnt:notice] [pid 19160:tid 484] AH00418: Parent: Created child process 19372
+[Wed Dec 11 14:09:19.864148 2024] [mpm_winnt:notice] [pid 19372:tid 544] AH00354: Child: Starting 1024 worker threads.
+[Wed Dec 11 14:15:50.330854 2024] [core:warn] [pid 12592:tid 468] AH00098: pid file D:/phpstudy_pro/Extensions/Apache2.4.39/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 11 14:15:50.331868 2024] [mpm_winnt:notice] [pid 12592:tid 468] AH00455: Apache/2.4.39 (Win64) OpenSSL/1.1.1b mod_fcgid/2.3.9a mod_log_rotate/1.02 configured -- resuming normal operations
+[Wed Dec 11 14:15:50.331868 2024] [mpm_winnt:notice] [pid 12592:tid 468] AH00456: Server built: Mar 27 2019 11:06:20
+[Wed Dec 11 14:15:50.331868 2024] [core:notice] [pid 12592:tid 468] AH00094: Command line: 'D:\\phpstudy_pro\\COM\\..\\Extensions\\Apache2.4.39\\\\bin\\httpd.exe -d D:/phpstudy_pro/Extensions/Apache2.4.39'
+[Wed Dec 11 14:15:50.334953 2024] [mpm_winnt:notice] [pid 12592:tid 468] AH00418: Parent: Created child process 12940
+[Wed Dec 11 14:15:50.648754 2024] [mpm_winnt:notice] [pid 12940:tid 552] AH00354: Child: Starting 1024 worker threads.
+[Wed Dec 11 14:16:05.867264 2024] [mpm_winnt:crit] [pid 12940:tid 552] AH02538: Child: Parent process exited abruptly. Child process is ending
+[Wed Dec 11 14:16:08.251528 2024] [core:warn] [pid 19032:tid 2408] AH00098: pid file D:/phpstudy_pro/Extensions/Apache2.4.39/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 11 14:16:08.253538 2024] [mpm_winnt:notice] [pid 19032:tid 2408] AH00455: Apache/2.4.39 (Win64) OpenSSL/1.1.1b mod_fcgid/2.3.9a mod_log_rotate/1.02 configured -- resuming normal operations
+[Wed Dec 11 14:16:08.253538 2024] [mpm_winnt:notice] [pid 19032:tid 2408] AH00456: Server built: Mar 27 2019 11:06:20
+[Wed Dec 11 14:16:08.253538 2024] [core:notice] [pid 19032:tid 2408] AH00094: Command line: 'D:\\phpstudy_pro\\COM\\..\\Extensions\\Apache2.4.39\\\\bin\\httpd.exe -d D:/phpstudy_pro/Extensions/Apache2.4.39'
+[Wed Dec 11 14:16:08.256982 2024] [mpm_winnt:notice] [pid 19032:tid 2408] AH00418: Parent: Created child process 16512
+[Wed Dec 11 14:16:08.570173 2024] [mpm_winnt:notice] [pid 16512:tid 552] AH00354: Child: Starting 1024 worker threads.
+[Thu Dec 12 08:14:35.339194 2024] [core:warn] [pid 21512:tid 544] AH00098: pid file D:/phpstudy_pro/Extensions/Apache2.4.39/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 12 08:14:35.341194 2024] [mpm_winnt:notice] [pid 21512:tid 544] AH00455: Apache/2.4.39 (Win64) OpenSSL/1.1.1b mod_fcgid/2.3.9a mod_log_rotate/1.02 configured -- resuming normal operations
+[Thu Dec 12 08:14:35.341194 2024] [mpm_winnt:notice] [pid 21512:tid 544] AH00456: Server built: Mar 27 2019 11:06:20
+[Thu Dec 12 08:14:35.341194 2024] [core:notice] [pid 21512:tid 544] AH00094: Command line: 'D:\\phpstudy_pro\\COM\\..\\Extensions\\Apache2.4.39\\\\bin\\httpd.exe -d D:/phpstudy_pro/Extensions/Apache2.4.39'
+[Thu Dec 12 08:14:35.345194 2024] [mpm_winnt:notice] [pid 21512:tid 544] AH00418: Parent: Created child process 23592
+[Thu Dec 12 08:14:35.741258 2024] [mpm_winnt:notice] [pid 23592:tid 552] AH00354: Child: Starting 1024 worker threads.
+[Thu Dec 12 08:14:47.781482 2024] [core:warn] [pid 25528:tid 428] AH00098: pid file D:/phpstudy_pro/Extensions/Apache2.4.39/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 12 08:14:47.781482 2024] [mpm_winnt:notice] [pid 25528:tid 428] AH00455: Apache/2.4.39 (Win64) OpenSSL/1.1.1b mod_fcgid/2.3.9a mod_log_rotate/1.02 configured -- resuming normal operations
+[Thu Dec 12 08:14:47.781482 2024] [mpm_winnt:notice] [pid 25528:tid 428] AH00456: Server built: Mar 27 2019 11:06:20
+[Thu Dec 12 08:14:47.781482 2024] [core:notice] [pid 25528:tid 428] AH00094: Command line: 'D:\\phpstudy_pro\\COM\\..\\Extensions\\Apache2.4.39\\\\bin\\httpd.exe -d D:/phpstudy_pro/Extensions/Apache2.4.39'
+[Thu Dec 12 08:14:47.781482 2024] [mpm_winnt:notice] [pid 25528:tid 428] AH00418: Parent: Created child process 22536
+[Thu Dec 12 08:14:48.203312 2024] [mpm_winnt:notice] [pid 22536:tid 560] AH00354: Child: Starting 1024 worker threads.
+[Fri Dec 13 08:49:45.580024 2024] [core:warn] [pid 3136:tid 460] AH00098: pid file D:/phpstudy_pro/Extensions/Apache2.4.39/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Fri Dec 13 08:49:45.580024 2024] [mpm_winnt:notice] [pid 3136:tid 460] AH00455: Apache/2.4.39 (Win64) OpenSSL/1.1.1b mod_fcgid/2.3.9a mod_log_rotate/1.02 configured -- resuming normal operations
+[Fri Dec 13 08:49:45.580024 2024] [mpm_winnt:notice] [pid 3136:tid 460] AH00456: Server built: Mar 27 2019 11:06:20
+[Fri Dec 13 08:49:45.580024 2024] [core:notice] [pid 3136:tid 460] AH00094: Command line: 'D:\\phpstudy_pro\\COM\\..\\Extensions\\Apache2.4.39\\\\bin\\httpd.exe -d D:/phpstudy_pro/Extensions/Apache2.4.39'
+[Fri Dec 13 08:49:45.595647 2024] [mpm_winnt:notice] [pid 3136:tid 460] AH00418: Parent: Created child process 16368
+[Fri Dec 13 08:49:45.986619 2024] [mpm_winnt:notice] [pid 16368:tid 556] AH00354: Child: Starting 1024 worker threads.
